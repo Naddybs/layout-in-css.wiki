@@ -8,4 +8,4 @@ De eerste 3 layouts lukten uiteindelijk, alleen merkte ik weer dat ik vast liep.
 
 <img width="344" alt="Schermafbeelding 2023-10-04 om 12 10 10" src="https://github.com/Naddybs/layout-in-css/assets/144009698/2b684351-0ad2-497e-8e75-aa2df22963be">
 
-### Dit zijn de basic layouts die ik moest na maken
+###  Dit zijn de basic layouts die ik moest na maken
